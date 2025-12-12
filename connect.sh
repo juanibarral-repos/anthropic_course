@@ -1,0 +1,1 @@
+docker run -p 8888:8888 -v "C:/Repos/local/ai_jupyter_docker:/home/jovyan/work" jupyter/base-notebook
